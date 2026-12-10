@@ -20,6 +20,8 @@ Here are our rules how to behave in the project.
 - There should be an Acceptance criteria to know when this issue is considered done
 - If there are any other comments, thoughts or similiar things, put it in "Other" on the end.
 
+Each issue with a unique functionallity should have its own branch. IF, changes are general for the whole project, working in main is okay.
+
 ****Notice! All issues maybe not require all the fields. ****
 
 ## Pull requests
